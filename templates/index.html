@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Joomla Finder (DE Region)</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Joomla Finder (Deutschland)</h1>
+    <p>Findet Websites via Google-Suche nach Region + Suchbegriff und prüft auf alte Joomla-Versionen.</p>
+
+    <form id="scan-form">
+      <label>Region/Bundesland/Stadt
+        <input id="region" required placeholder="z. B. Köln oder Sachsen-Anhalt" />
+      </label>
+      <label>Branche/Suchbegriff
+        <input id="keyword" required placeholder="z. B. Zahnarzt" />
+      </label>
+      <label>Max. Google-Ergebnisse (10-50)
+        <input id="max_results" type="number" min="10" max="50" value="20" />
+      </label>
+      <button type="submit">Scannen</button>
+    </form>
+
+    <p class="hint">Nutzung nur für autorisierte Sicherheitsprüfungen.</p>
+
+    <section id="status"></section>
+    <section id="results"></section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
